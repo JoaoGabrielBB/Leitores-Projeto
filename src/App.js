@@ -1,24 +1,46 @@
-import logo from './logo.svg';
-import './App.css';
+import styled from "styled-components";
+import Header from "./components/Header";
+import Card from "./components/Card";
+import EstanteManga from "./components/EstanteManga";
+import EstanteFoda from "./components/EstanteFoda";
+import Escritor from "./components/Escritor";
+
+const AppContainer = styled.div`
+  width: 100vw;
+  height: 100vh;
+  background: #D9D9D9
+  color: #000
+  display: flex;
+  align-items: center;
+  text-align: center
+  
+`
+
+const Destaque = styled.h2`
+  fontsize: 20px
+`
+const EstanteTitulo = styled.h2`
+  fontsize: 20px
+
+`
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <AppContainer>
+      <Header />
+      <Destaque>Destaques da Semana</Destaque>
+      <Card />
+      <EstanteTitulo>
+        ESTANTE
+      </EstanteTitulo>
+    <EstanteManga />
+    <EstanteFoda />
+    <Destaque>
+      ESCRITOR DESTAQUE
+    </Destaque>
+    <Escritor />
+    </AppContainer>
+
   );
 }
 
